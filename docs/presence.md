@@ -29,7 +29,7 @@ rides on the finish line changes.
 ## The six moments
 
 1. **Tab title.** The window title becomes `{title} {cwd}`, for example
-   `SHINOBI-0 ~/Code/sparklebios`, with `$HOME` shown as `~`. Set on every
+   `SHINOBI-0 ~/Code/reactivepixels/sparklebios`, with `$HOME` shown as `~`. Set on every
    prompt. In zsh and bash it is skipped on `TERM=dumb` and `TERM=linux`. In
    fish it goes through `fish_title`, so fish decides where a title is worth
    setting. Config key: `title`.
